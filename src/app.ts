@@ -8,6 +8,9 @@ export default function createApp() {
     app.use(json());
     app.use(cors())
     
+    const corsOptions = {
+        origin:"*"
+    }
     app.use("/api",router)
 
     return app;
