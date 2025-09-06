@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "PSG"
+  },
+  {
+    "name": "Teste update",
+    "id": 2
+  },
+  {
+    "id": 3,
+    "name": "Barcelona"
+  },
+  {
+    "id": 4,
+    "name": "Bayern de Munique"
+  },
+  {
+    "id": 5,
+    "name": "Manchester City"
+  },
+  {
+    "id": 6,
+    "name": "Manchester United"
+  },
+  {
+    "id": 7,
+    "name": "Chelsea"
+  },
+  {
+    "id": 8,
+    "name": "Liverpool"
+  },
+  {
+    "id": 9,
+    "name": "Arsenal"
+  },
+  {
+    "id": 10,
+    "name": "Atlético de Madrid"
+  },
+  {
+    "id": 11,
+    "name": "Juventus"
+  },
+  {
+    "id": 12,
+    "name": "Inter de Milão"
+  },
+  {
+    "id": 13,
+    "name": "Milan"
+  },
+  {
+    "id": 14,
+    "name": "Borussia Dortmund"
+  },
+  {
+    "id": 15,
+    "name": "RB Leipzig"
+  },
+  {
+    "id": 16,
+    "name": "Napoli"
+  },
+  {
+    "id": 17,
+    "name": "Benfica"
+  },
+  {
+    "id": 18,
+    "name": "Porto"
+  },
+  {
+    "id": 19,
+    "name": "Sporting"
+  },
+  {
+    "id": 20,
+    "name": "Ajax"
+  }
+]

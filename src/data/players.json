@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "Lucas Andrade",
+    "club": "São Paulo FC",
+    "nationality": "Brasil",
+    "position": "Atacante",
+    "statistics": {
+      "Overall": 82,
+      "Pace": 87,
+      "Shooting": 80,
+      "Passing": 74,
+      "Dribbling": 85,
+      "Defending": 40,
+      "Physical": 76
+    }
+  },
+  {
+    "id": 2,
+    "name": "James O'Connor",
+    "club": "Manchester United",
+    "nationality": "Inglaterra",
+    "position": "Meia Ofensivo",
+    "statistics": {
+      "Overall": 84,
+      "Pace": 75,
+      "Shooting": 78,
+      "Passing": 88,
+      "Dribbling": 83,
+      "Defending": 60,
+      "Physical": 72
+    }
+  },
+  {
+    "id": 3,
+    "name": "Marco De Rossi",
+    "club": "Juventus",
+    "nationality": "Itália",
+    "position": "Zagueiro",
+    "statistics": {
+      "Overall": 79,
+      "Pace": 65,
+      "Shooting": 55,
+      "Passing": 70,
+      "Dribbling": 60,
+      "Defending": 85,
+      "Physical": 83
+    }
+  },
+  {
+    "id": 4,
+    "name": "Akira Tanaka",
+    "club": "FC Tokyo",
+    "nationality": "Japão",
+    "position": "Lateral Direito",
+    "statistics": {
+      "Overall": 77,
+      "Pace": 86,
+      "Shooting": 60,
+      "Passing": 72,
+      "Dribbling": 75,
+      "Defending": 78,
+      "Physical": 70
+    }
+  },
+  {
+    "id": 5,
+    "name": "David Müller",
+    "club": "Bayern de Munique",
+    "nationality": "Alemanha",
+    "position": "Volante",
+    "statistics": {
+      "Overall": 83,
+      "Pace": 72,
+      "Shooting": 68,
+      "Passing": 82,
+      "Dribbling": 77,
+      "Defending": 84,
+      "Physical": 80
+    }
+  },
+  {
+    "id": 6,
+    "name": "Ousmane Diarra",
+    "club": "PSG",
+    "nationality": "França",
+    "position": "Ponta Esquerda",
+    "statistics": {
+      "Overall": 85,
+      "Pace": 91,
+      "Shooting": 79,
+      "Passing": 76,
+      "Dribbling": 88,
+      "Defending": 42,
+      "Physical": 74
+    }
+  },
+  {
+    "id": 7,
+    "name": "Santiago Ramírez",
+    "club": "River Plate",
+    "nationality": "Argentina",
+    "position": "Centroavante",
+    "statistics": {
+      "Overall": 80,
+      "Pace": 78,
+      "Shooting": 83,
+      "Passing": 68,
+      "Dribbling": 75,
+      "Defending": 45,
+      "Physical": 82
+    }
+  },
+  {
+    "id": 8,
+    "name": "Ethan Johnson",
+    "club": "LA Galaxy",
+    "nationality": "Estados Unidos",
+    "position": "Goleiro",
+    "statistics": {
+      "Overall": 81,
+      "Pace": 45,
+      "Shooting": 20,
+      "Passing": 60,
+      "Dribbling": 40,
+      "Defending": 82,
+      "Physical": 84
+    }
+  },
+  {
+    "id": 9,
+    "name": "Gabriel Ferreira",
+    "club": "Flamengo",
+    "nationality": "Brasil",
+    "position": "Meia Ofensivo",
+    "statistics": {
+      "Overall": 82,
+      "Pace": 78,
+      "Shooting": 80,
+      "Passing": 85,
+      "Dribbling": 83,
+      "Defending": 55,
+      "Physical": 74
+    }
+  },
+  {
+    "name": "Gabriel Ferreira",
+    "club": "Flamengo",
+    "nationality": "Brasil",
+    "position": "Meia Ofensivo",
+    "statistics": {
+      "Overall": 82,
+      "Pace": 78,
+      "Shooting": 80,
+      "Passing": 85,
+      "Dribbling": 83,
+      "Defending": 55,
+      "Physical": 74
+    },
+    "id": 10
+  },
+  {
+    "id": 12,
+    "name": "Thiago Costa",
+    "club": "Palmeiras",
+    "nationality": "Brasil",
+    "position": "Centroavante",
+    "statistics": {
+      "Overall": 84,
+      "Pace": 82,
+      "Shooting": 87,
+      "Passing": 70,
+      "Dribbling": 78,
+      "Defending": 45,
+      "Physical": 85
+    }
+  },
+  {
+    "id": 13,
+    "name": "Rafael Torres",
+    "club": "Atlético Mineiro",
+    "nationality": "Brasil",
+    "position": "Zagueiro",
+    "statistics": {
+      "Overall": 80,
+      "Pace": 68,
+      "Shooting": 55,
+      "Passing": 65,
+      "Dribbling": 60,
+      "Defending": 86,
+      "Physical": 84
+    }
+  }
+]
